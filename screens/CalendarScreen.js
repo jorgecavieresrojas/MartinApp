@@ -70,6 +70,7 @@ export default function CalendarScreen({ profile }) {
         data={dayEvents}
         keyExtractor={(e) => e.id}
         ListHeaderComponent={ListHeader}
+        stickyHeaderIndices={[0]}
         renderItem={({ item }) => (
           <View style={{ padding: 12, borderBottomWidth: 1, borderBottomColor: "#eee", backgroundColor: "white" }}>
             <Text style={{ fontWeight: "600" }}>{item.title}</Text>
